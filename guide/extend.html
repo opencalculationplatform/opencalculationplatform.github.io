@@ -105,6 +105,7 @@ def deflection(w: "kN/m", L: "m", E: "GPa" = 210, I: "cm^4" = 8356) -&gt; "mm":
 
 <h2 id="plugins">Plugins for developers</h2>
 <p>Developers can extend OCP in C#: new functions (with units, descriptions and categories), new calculation sections, components with their own forms and reports. <strong>File › Plugin Manager</strong> installs, enables, disables and sets up plugins. The plugin SDK, its documentation and an example plugin are open source, in <a href="https://github.com/opencalculationplatform/ocp-core">OCP core on GitHub</a>: start with the <a href="https://github.com/opencalculationplatform/ocp-core/blob/main/docs/Plugins/DeveloperGuide.md">developer guide</a>.</p>
+<p>To start a plugin, with the .NET SDK installed: <code>dotnet new install OCP.Plugin.Templates</code>, then <code>dotnet new ocp-plugin -n MyCompany.MyPlugin</code>. <code>dotnet build -c Release</code> in the new folder makes the <code>.ocpplugin</code> file that Plugin Manager installs. The packages are on <a href="https://www.nuget.org/packages/OCP.Plugin.SDK">nuget.org</a>.</p>
 
       <nav class="pager"><a href="reports.html">← Reports, and opening Mathcad files</a><a href="phone.html">The phone app →</a></nav>
     </main>

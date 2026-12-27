@@ -52,9 +52,6 @@
 
           <div class="lane next">
             <div class="lane-head"><span class="dot"></span><h2>Next</h2><p>Planned</p></div>
-            <div class="item"><h3>Open-source calculation engine</h3><p>OCP's engine (formulas, units, solvers, symbolic math) published as open source, so anyone can check how results are worked out.</p></div>
-            <div class="item"><h3>Plugins for developers</h3><p>A ready-made project template and documentation for writing OCP plugins in C#: new functions, calculation sections and components.</p></div>
-            <div class="item"><h3>Dark theme</h3><p>OCP in dark colours on the phone, following the phone's setting.</p></div>
             <div class="item"><h3>Your own web address</h3><p>A short, easy-to-share address for the website.</p></div>
           </div>
 
@@ -73,6 +70,13 @@
       <div class="wrap">
         <div class="section-head"><p class="kicker">Released</p><h2>Recently shipped</h2></div>
         <div class="timeline">
+          <div class="release">
+            <div class="version">0.9.11</div>
+            <ul>
+              <li>Plugins for developers on NuGet: <code>dotnet new install OCP.Plugin.Templates</code>, then <code>dotnet new ocp-plugin</code>.</li>
+              <li>OCP core is open source: the engine, document model and plugin SDK, at <a href="https://github.com/opencalculationplatform/ocp-core">github.com/opencalculationplatform/ocp-core</a>.</li>
+            </ul>
+          </div>
           <div class="release">
             <div class="version">0.9.10</div>
             <ul>
